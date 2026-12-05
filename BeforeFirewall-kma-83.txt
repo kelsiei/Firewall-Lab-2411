@@ -1,0 +1,12 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-04 15:21 -0700
+Nmap scan report for ubuntu-kma-83 (192.168.64.3)
+Host is up (0.00020s latency).
+rDNS record for 192.168.64.3: ssllab-kma-83.kpu.ca
+Not shown: 998 closed tcp ports (reset)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+80/tcp  open  http
+443/tcp open  https
+MAC Address: 12:36:16:4D:DB:B7 (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.11 seconds
